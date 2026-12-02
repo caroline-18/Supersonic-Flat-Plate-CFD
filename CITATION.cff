@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this MATLAB implementation, please cite this repository and Anderson's CFD textbook."
+title: "Supersonic Flat-Plate Flow: Anderson Chapter 10 MATLAB Solver"
+type: software
+authors:
+  - family-names: Swamy
+    given-names: "Krysal Venissa"
+year: 2026
+license: MIT
+keywords:
+  - computational fluid dynamics
+  - MacCormack method
+  - compressible Navier-Stokes
+  - flat plate
+  - MATLAB
+references:
+  - type: book
+    authors:
+      - family-names: Anderson
+        given-names: "John D., Jr."
+    title: "Computational Fluid Dynamics: The Basics with Applications"
+    publisher:
+      name: McGraw-Hill
+    year: 1995
+    isbn: "978-0-07-001685-9"
+
