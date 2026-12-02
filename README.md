@@ -1,4 +1,4 @@
-# Supersonic flow over a flat plate — Anderson Chapter 10
+# Supersonic flow over a flat plate
 
 This repository solves the two-dimensional, laminar, compressible
 Navier–Stokes equations for Mach-4 flow over a flat plate. It follows the
